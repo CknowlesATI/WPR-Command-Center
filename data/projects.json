@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-20T19:56:39.535Z",
+  "lastUpdated": "2026-11-23T23:45:08.185Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -12,7 +12,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 52,
-      "overdueTasks": 3,
+      "overdueTasks": 5,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -385,6 +385,20 @@
           "label": "Overdue task",
           "detail": "Rack Build: Set up Family Room TV for Crestron control.",
           "dueDate": "2026-11-18",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Install: Mudroom: Locate WAP 102 wire and prep for install",
+          "dueDate": "2026-11-20",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Rack Build: Turn auto reboot on in rack PDU 1 after rack is up and running stable.",
+          "dueDate": "2026-11-20",
           "source": "Pulse"
         }
       ],
@@ -969,7 +983,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 28,
+      "openTasks": 29,
       "overdueTasks": 5,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -1113,6 +1127,12 @@
           "externalUrl": ""
         },
         {
+          "name": "Install: L3 Kitchen: Move WAP",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
           "name": "Install: Level 1: Garage - Locate camera wiring and expose",
           "status": "todo",
           "source": "Pulse",
@@ -1227,7 +1247,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 29,
+      "openTasks": 28,
       "overdueTasks": 5,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -1402,12 +1422,6 @@
         },
         {
           "name": "Rack Build: Family and Flex PDUs do not match in System and Domotz",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Need 2 Black 3D printed camera bases.",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1879,8 +1893,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 61,
-      "overdueTasks": 5,
+      "openTasks": 60,
+      "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1890,12 +1904,6 @@
         "changeOrders": ""
       },
       "taskList": [
-        {
-          "name": "Admin: Item needs to be added/requested in WeQuote for the job: (1ea) Future Automation IWRE4. Note taken by Quincy on 1/21/26",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
         {
           "name": "Admin: Lvl 3 Flex Room - will need horizontal adapter for mounting TV at install",
           "status": "todo",
@@ -2291,13 +2299,6 @@
         {
           "severity": "red",
           "label": "Overdue task",
-          "detail": "Admin: Item needs to be added/requested in WeQuote for the job: (1ea) Future Automation IWRE4. Note taken by Quincy on 1/21/26",
-          "dueDate": "2026-01-23",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
           "detail": "Install: Walk unit and mark up plan accordingly. Install cover plates where needed.",
           "dueDate": "2026-05-26",
           "source": "Pulse"
@@ -2336,7 +2337,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 49,
-      "overdueTasks": 8,
+      "overdueTasks": 10,
       "highPriorityTasks": 2,
       "risks": 0,
       "nextHandoff": null,
@@ -3749,8 +3750,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 28,
-      "overdueTasks": 10,
+      "openTasks": 27,
+      "overdueTasks": 9,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3768,12 +3769,6 @@
         },
         {
           "name": "Admin: Item needs to be added/requested in WeQuote for the job: (1ea) Future Automation IWRE4. Note taken by Quincy on 1/21/26",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Any chance tomorrow morning, we can get blessing to put in a blank black bottom plate on your TV bac",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3991,14 +3986,14 @@
         {
           "severity": "red",
           "label": "Overdue task",
-          "detail": "Equipment Installation Tracker - Lvl 1: Any chance tomorrow morning, we can get blessing to put in a blank black bottom plate on your TV bac",
+          "detail": "Install: Kitchen Patio: Install two black outdoor blank plates on wiring locations",
           "dueDate": "2026-10-16",
           "source": "Pulse"
         },
         {
           "severity": "red",
           "label": "Overdue task",
-          "detail": "Install: Kitchen Patio: Install two black outdoor blank plates on wiring locations",
+          "detail": "Install: TV Locations w/ no back-box: Trim out wiring with two network jacks using blue and grey Cat6 wires. Blue on bottom.",
           "dueDate": "2026-10-16",
           "source": "Pulse"
         }
