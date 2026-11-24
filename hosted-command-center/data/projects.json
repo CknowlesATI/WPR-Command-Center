@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23T23:45:08.185Z",
+  "lastUpdated": "2026-11-24T22:16:18.655Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -2727,8 +2727,8 @@
       "phase": "Pre-Wire",
       "startDate": null,
       "endDate": null,
-      "openTasks": 10,
-      "overdueTasks": 2,
+      "openTasks": 9,
+      "overdueTasks": 1,
       "highPriorityTasks": 4,
       "risks": 0,
       "nextHandoff": null,
@@ -2740,12 +2740,6 @@
       "taskList": [
         {
           "name": "Install: Final Room Checklist has been completed.",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Level 3: Move BackBox in Library/Office to Center of wall.",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -2835,13 +2829,6 @@
           "label": "Overdue task",
           "detail": "Install: WB Back boxes are onsite (9 total) - these need to be installed. Some areas still need framing finished. (talk to Bill about which ",
           "dueDate": "2026-06-05",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Install: Level 3: Move BackBox in Library/Office to Center of wall.",
-          "dueDate": "2026-11-04",
           "source": "Pulse"
         },
         {
@@ -3178,7 +3165,7 @@
       "phase": "WPR Handover",
       "startDate": "2025-06-02",
       "endDate": "2026-09-01",
-      "openTasks": 24,
+      "openTasks": 25,
       "overdueTasks": 10,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -3239,6 +3226,12 @@
         },
         {
           "name": "Install: Clean up Pendant Speaker Wires.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Family Room: Swap out 5m HDMI cable for 7m so that it will reach into the rack completely. Plug directly into game console, do not ",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3746,7 +3739,7 @@
       "name": "WPR Condo 201",
       "area": "Condos/Penthouse",
       "team": "Big-D Condos/Penthouse",
-      "health": "green",
+      "health": "red",
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
@@ -5083,7 +5076,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 25,
-      "overdueTasks": 14,
+      "overdueTasks": 13,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -5323,7 +5316,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 3,
-      "overdueTasks": 0,
+      "overdueTasks": 3,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -5375,7 +5368,29 @@
           "status": ""
         }
       ],
-      "attention": [],
+      "attention": [
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Satcom - Prewire: In the Lower level bar we need roughly 10 feet of plastic conduit and two 90 conduit pieces for the bar to get the flood w",
+          "dueDate": "2026-11-23",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Satcom - Prewire: In the main level powder, the wire for the toilet needs to be moved. They added an extra 2 x 6 wall.",
+          "dueDate": "2026-11-23",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Satcom - Prewire: In the master bedroom closet, the flood is on the opposite wall from where the washer and dryer will be",
+          "dueDate": "2026-11-23",
+          "source": "Pulse"
+        }
+      ],
       "links": []
     },
     {
