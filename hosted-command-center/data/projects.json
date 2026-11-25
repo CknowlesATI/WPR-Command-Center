@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-24T22:16:18.655Z",
+  "lastUpdated": "2026-11-25T21:33:04.883Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -984,7 +984,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 29,
-      "overdueTasks": 5,
+      "overdueTasks": 6,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1234,6 +1234,13 @@
           "detail": "Install: Full site walk",
           "dueDate": "2026-10-12",
           "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Install: L3 Kitchen: Move WAP",
+          "dueDate": "2026-11-24",
+          "source": "Pulse"
         }
       ],
       "links": []
@@ -1247,7 +1254,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 28,
+      "openTasks": 13,
       "overdueTasks": 5,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -1277,115 +1284,25 @@
           "externalUrl": ""
         },
         {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Driveway — Install Ubiquiti G6 Turret",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Equipment Installation Tracker - Lvl 1: L1 Entry — Install Ubiquiti G4 Doorbell Pro PoE Kit",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
         },
         {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Entry — Install Ubiquiti G6 Turret",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Garage — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Mudroom — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Bedroom 3 — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Family Room — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Family Room — Install Future Automation PS65",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Family Room — Install Samsung QN85QN80HAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Primary Bed Splice primary sitting room tv. RTV WIRE",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Primary Closet — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Primary Sitting — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Primary Sitting — Install Future Automation PS55",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Primary Sitting — Install Samsung QN65QN80HAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Flex — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Flex — Install Future Automation PS65",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Flex — Install Samsung QN85QN80HAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Hot Tub Terrace — Install Sonance MX66 (2)",
+          "name": "Equipment Installation Tracker - Lvl 3: Install Cherry Bombs",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
         },
         {
           "name": "Equipment Installation Tracker - Lvl 3: L3 Kitchen — Install Ubiquiti U7-Pro-Max",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Add Blank plate at livingroom tv Location",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
