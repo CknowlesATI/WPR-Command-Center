@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T21:01:42.012Z",
+  "lastUpdated": "2026-12-01T01:45:21.413Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -12,7 +12,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 52,
-      "overdueTasks": 5,
+      "overdueTasks": 7,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -399,6 +399,13 @@
           "label": "Overdue task",
           "detail": "Rack Build: Turn auto reboot on in rack PDU 1 after rack is up and running stable.",
           "dueDate": "2026-11-20",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Rack Build: Add APs and Cameras to Domotz after install",
+          "dueDate": "2026-11-27",
           "source": "Pulse"
         }
       ],
@@ -984,7 +991,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 29,
-      "overdueTasks": 6,
+      "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -996,18 +1003,6 @@
       "taskList": [
         {
           "name": "Admin: As-builts turned into design 5/20/26",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Admin: Unit 4 - Lvl 3 - Flex - will need horizontal adapter for tv mount with where the WB was placed on the wall (see pic in notes)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Admin: Unit 4 - Primary Bedroom - possibly need vertical adapter for tv mount with where the back box is placed. See pic in notes",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1109,7 +1104,19 @@
           "externalUrl": ""
         },
         {
+          "name": "Finance: Expedited shipping charges $556.41, is this going to be billable to homeowner?",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
           "name": "Install: Close open observation",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Document the Unit 4 patch-panel port map",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1203,20 +1210,6 @@
         {
           "severity": "red",
           "label": "Overdue task",
-          "detail": "Admin: Unit 4 - Lvl 3 - Flex - will need horizontal adapter for tv mount with where the WB was placed on the wall (see pic in notes)",
-          "dueDate": "2026-03-06",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Admin: Unit 4 - Primary Bedroom - possibly need vertical adapter for tv mount with where the back box is placed. See pic in notes",
-          "dueDate": "2026-03-06",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
           "detail": "Install: Lvl 3 - we are not doing pendant speakers in this unit. We need to clean up the speaker wire hanging from the beams",
           "dueDate": "2026-06-10",
           "source": "Pulse"
@@ -1254,8 +1247,8 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 13,
-      "overdueTasks": 5,
+      "openTasks": 12,
+      "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1273,12 +1266,6 @@
         },
         {
           "name": "ATI PM: Christen, The Sonos will need to be transferred to the new customer. As well as the Apple TV's",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Admin: Unit 5 - Lvl 2 - Family - WB box is not centered, need horizontal adapter for tv mount at install (pic in notes)",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1375,13 +1362,6 @@
         }
       ],
       "attention": [
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Admin: Unit 5 - Lvl 2 - Family - WB box is not centered, need horizontal adapter for tv mount at install (pic in notes)",
-          "dueDate": "2026-03-06",
-          "source": "Pulse"
-        },
         {
           "severity": "red",
           "label": "Overdue task",
@@ -2266,7 +2246,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 49,
+      "openTasks": 47,
       "overdueTasks": 10,
       "highPriorityTasks": 2,
       "risks": 0,
@@ -2291,12 +2271,6 @@
         },
         {
           "name": "Admin: Unit 8 - update WB back box locations and list (possible changes)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Admin: Unit 8 access control",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -2464,19 +2438,19 @@
           "externalUrl": ""
         },
         {
-          "name": "Install: Add network line from our pannel to shade pannel",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Install: Bed 1: Cut in LV1 and install blank plate",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
         },
         {
-          "name": "Install: Check tv settings. CEC is not powering down tv only going to art mode",
+          "name": "Install: Check roof splice points for 302 & 310. Dig up 317.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Contact builder to get 20amp outlets in rack closet",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -2488,19 +2462,7 @@
           "externalUrl": ""
         },
         {
-          "name": "Install: Find a final solution to modem in rack room. Find buried conduit",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Install: LVL3: Kitchen - Line up WAO wiring with sprinkler head",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Lvl 3 WestTerrace - Land speaker wire (2) in planter boxes once the planter boxes have been installed.",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -2530,13 +2492,13 @@
           "externalUrl": ""
         },
         {
-          "name": "Install: ensure NVR cameras are working",
+          "name": "Install: Troubleshoot Distribution Amp 2",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
         },
         {
-          "name": "Install: troubleshoot landscape speakers. and remaining pendant speakers",
+          "name": "Install: ensure NVR cameras are working",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -2567,6 +2529,12 @@
         },
         {
           "name": "Rack Build: Rename Library Apple TV Port 8 To Library Switch Port 8 in all places needed",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Warehouse: Do we know when the access control parts will arrive?",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -2606,13 +2574,6 @@
         {
           "severity": "red",
           "label": "Overdue task",
-          "detail": "Admin: Unit 8 access control",
-          "dueDate": "2026-01-20",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
           "detail": "Admin: Item needs to be added/requested in WeQuote for the job: (1ea) Future Automation IWRE4. Note taken by Quincy on 1/21/26",
           "dueDate": "2026-01-23",
           "source": "Pulse"
@@ -2622,13 +2583,6 @@
           "label": "Overdue task",
           "detail": "Admin: Unit 8 level 1 bed 1 wap",
           "dueDate": "2026-01-28",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Install: Lvl 3 WestTerrace - Land speaker wire (2) in planter boxes once the planter boxes have been installed.",
-          "dueDate": "2026-06-12",
           "source": "Pulse"
         },
         {
@@ -2644,6 +2598,20 @@
           "detail": "Rack Build: Please turn on \"Auto Reboot\" on pdu 1 and pdu 2 when rack is installed and powered.",
           "dueDate": "2026-11-03",
           "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Rack Build: Finish Domotz for Cameras and APs",
+          "dueDate": "2026-11-06",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Install: Add Black plate in the Bar ceiling",
+          "dueDate": "2026-11-19",
+          "source": "Pulse"
         }
       ],
       "links": []
@@ -2657,7 +2625,7 @@
       "phase": "Pre-Wire",
       "startDate": null,
       "endDate": null,
-      "openTasks": 9,
+      "openTasks": 10,
       "overdueTasks": 1,
       "highPriorityTasks": 4,
       "risks": 0,
@@ -2668,6 +2636,12 @@
         "changeOrders": ""
       },
       "taskList": [
+        {
+          "name": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
         {
           "name": "Install: Final Room Checklist has been completed.",
           "status": "todo",
@@ -2801,7 +2775,7 @@
       "phase": "Pre-Wire",
       "startDate": null,
       "endDate": null,
-      "openTasks": 9,
+      "openTasks": 10,
       "overdueTasks": 3,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -2812,6 +2786,12 @@
         "changeOrders": ""
       },
       "taskList": [
+        {
+          "name": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
         {
           "name": "Install: Allwest modem – photos of connections (any unit)",
           "status": "todo",
@@ -2931,7 +2911,7 @@
       "phase": "Pre-Wire",
       "startDate": null,
       "endDate": null,
-      "openTasks": 6,
+      "openTasks": 7,
       "overdueTasks": 0,
       "highPriorityTasks": 1,
       "risks": 0,
@@ -2942,6 +2922,12 @@
         "changeOrders": ""
       },
       "taskList": [
+        {
+          "name": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
         {
           "name": "Install: Close open observation",
           "status": "todo",
@@ -3029,7 +3015,7 @@
       "phase": "Pre-Wire",
       "startDate": null,
       "endDate": null,
-      "openTasks": 2,
+      "openTasks": 3,
       "overdueTasks": 0,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -3040,6 +3026,12 @@
         "changeOrders": ""
       },
       "taskList": [
+        {
+          "name": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
         {
           "name": "Install: Level 2: Family Room - right rear speaker wire needs brought down off of I-beam",
           "status": "todo",
@@ -3332,12 +3324,12 @@
       "name": "WPR Condo 102",
       "area": "Condos/Penthouse",
       "team": "Big-D Condos/Penthouse",
-      "health": "green",
+      "health": "red",
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 39,
-      "overdueTasks": 6,
+      "openTasks": 40,
+      "overdueTasks": 7,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3577,6 +3569,12 @@
         },
         {
           "name": "Install: Relocate keypad (KP-102) wire in the Vestibule.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Warehouse: Please stage the bin for this job",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -4159,8 +4157,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 80,
-      "overdueTasks": 11,
+      "openTasks": 79,
+      "overdueTasks": 10,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -4178,12 +4176,6 @@
         },
         {
           "name": "ATI: Update Redline to reflect Kitchen Phone/Data (PD-103) is buried behind the millwork.",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Admin: Current Proposal - Rec Room shows PS 80 mount... we only have a WB31 in place here. This will need to be a PS65 mount and will requir",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -4692,13 +4684,6 @@
         {
           "severity": "red",
           "label": "Overdue task",
-          "detail": "Admin: Current Proposal - Rec Room shows PS 80 mount... we only have a WB31 in place here. This will need to be a PS65 mount and will requir",
-          "dueDate": "2026-08-14",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
           "detail": "Install: Primary Steam Shower - need to see if we can get a cat6 to the steam shower controller (need to verify with Shamrock/Plummers if th",
           "dueDate": "2026-08-17",
           "source": "Pulse"
@@ -4723,6 +4708,13 @@
           "detail": "Install: AV Mech Room - ADD a picture of the wall in the mech room where the smurf tube meets the metal conduit that runs to the basement (B",
           "dueDate": "2026-08-19",
           "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Install: Rec Room WB31 - touch base with Jason to see if this box can be mounted yet (it was left tacked to the wall). See if BigD need any ",
+          "dueDate": "2026-08-21",
+          "source": "Pulse"
         }
       ],
       "links": []
@@ -4736,8 +4728,8 @@
       "phase": "Trim",
       "startDate": "2025-06-04",
       "endDate": "2026-11-30",
-      "openTasks": 31,
-      "overdueTasks": 5,
+      "openTasks": 30,
+      "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -4749,12 +4741,6 @@
       "taskList": [
         {
           "name": "Admin: Prewire Additions 0678 needs approved (covers back boxes)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Admin: Wade, where are we at with the change order for the volume controls and touch panels? Do we have time to edit that C/O for a few more",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -4970,13 +4956,6 @@
           "label": "Overdue task",
           "detail": "Production: What is the meaning of Life, the Universe, and Everything",
           "dueDate": "2026-05-07",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Admin: Wade, where are we at with the change order for the volume controls and touch panels? Do we have time to edit that C/O for a few more",
-          "dueDate": "2026-06-17",
           "source": "Pulse"
         },
         {
