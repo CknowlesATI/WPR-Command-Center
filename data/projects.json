@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T01:45:21.413Z",
+  "lastUpdated": "2026-12-02T10:39:35.301Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -11,7 +11,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 52,
+      "openTasks": 53,
       "overdueTasks": 7,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -324,6 +324,12 @@
         },
         {
           "name": "Rack Build: Turn auto reboot on in rack PDU 1 after rack is up and running stable.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Warehouse: Linked C/O 1.1 Security System 11/25/26: Return parts back to stock",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1342,8 +1348,8 @@
         {
           "key": "trim",
           "label": "Trim",
-          "start": "2026-10-05",
-          "end": "2026-10-05",
+          "start": "2026-09-15",
+          "end": "2026-09-15",
           "status": "complete"
         },
         {
@@ -2247,7 +2253,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 47,
-      "overdueTasks": 10,
+      "overdueTasks": 11,
       "highPriorityTasks": 2,
       "risks": 0,
       "nextHandoff": null,
@@ -2626,7 +2632,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 10,
-      "overdueTasks": 1,
+      "overdueTasks": 2,
       "highPriorityTasks": 4,
       "risks": 0,
       "nextHandoff": null,
@@ -2736,6 +2742,13 @@
           "source": "Pulse"
         },
         {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
+          "dueDate": "2026-12-01",
+          "source": "Pulse"
+        },
+        {
           "severity": "green",
           "label": "New",
           "detail": "Procore #366: WPR Observation TH Unit 9 There are several penetrations through the CLT that are not caulked.",
@@ -2776,7 +2789,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 10,
-      "overdueTasks": 3,
+      "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -2898,6 +2911,13 @@
           "detail": "Install: Install WB Back boxes (8 total)",
           "dueDate": "2026-06-19",
           "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
+          "dueDate": "2026-12-01",
+          "source": "Pulse"
         }
       ],
       "links": []
@@ -2912,7 +2932,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 7,
-      "overdueTasks": 0,
+      "overdueTasks": 1,
       "highPriorityTasks": 1,
       "risks": 0,
       "nextHandoff": null,
@@ -2998,6 +3018,13 @@
       "attention": [
         {
           "severity": "red",
+          "label": "Overdue task",
+          "detail": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
+          "dueDate": "2026-12-01",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
           "label": "Critical aging",
           "detail": "Procore #250: Nicked wire",
           "dueDate": null,
@@ -3016,7 +3043,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 3,
-      "overdueTasks": 0,
+      "overdueTasks": 1,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3075,7 +3102,15 @@
           "status": ""
         }
       ],
-      "attention": [],
+      "attention": [
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
+          "dueDate": "2026-12-01",
+          "source": "Pulse"
+        }
+      ],
       "links": []
     },
     {
@@ -3665,7 +3700,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 27,
+      "openTasks": 29,
       "overdueTasks": 9,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -3779,6 +3814,12 @@
           "externalUrl": ""
         },
         {
+          "name": "Install: Center living room tv using offset.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
           "name": "Install: Final Room Checklist has been completed.",
           "status": "todo",
           "source": "Pulse",
@@ -3798,6 +3839,12 @@
         },
         {
           "name": "Install: Living Room - Sub location needs power (either move sub or get them to move power)",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Livingroom TV Grey network cable is intermittent. May need to check termination",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -4991,8 +5038,8 @@
       "phase": "Install",
       "startDate": null,
       "endDate": null,
-      "openTasks": 25,
-      "overdueTasks": 14,
+      "openTasks": 24,
+      "overdueTasks": 13,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -5136,12 +5183,6 @@
         },
         {
           "name": "Admin: ATI: Reconcile parts for final billing.",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Camer NVR offline - Thursday 11-5-26 2:38pm",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -5353,8 +5394,8 @@
         {
           "key": "trim",
           "label": "Trim",
-          "start": "2026-11-09",
-          "end": "2026-11-09",
+          "start": "2026-12-14",
+          "end": "2026-12-14",
           "status": ""
         },
         {
