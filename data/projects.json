@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T10:39:35.301Z",
+  "lastUpdated": "2026-12-03T14:56:51.195Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -12,7 +12,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 53,
-      "overdueTasks": 7,
+      "overdueTasks": 8,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1796,8 +1796,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 61,
-      "overdueTasks": 5,
+      "openTasks": 60,
+      "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -2166,12 +2166,6 @@
           "status": "progress",
           "source": "Procore",
           "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Please stage the bin for this job",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
         }
       ],
       "timelines": [
@@ -2232,13 +2226,6 @@
           "detail": "Install: Site walk",
           "dueDate": "2026-10-05",
           "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Warehouse: Please stage the bin for this job",
-          "dueDate": "2026-11-25",
-          "source": "Pulse"
         }
       ],
       "links": []
@@ -2252,7 +2239,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 47,
+      "openTasks": 22,
       "overdueTasks": 11,
       "highPriorityTasks": 2,
       "risks": 0,
@@ -2283,156 +2270,6 @@
         },
         {
           "name": "Admin: Unit 8 level 1 bed 1 wap",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Driveway — Install Ubiquiti G6 PTZ",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Entry — Install Ubiquiti G6 Pro Entry",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Front Entry — Install Ubiquiti G6 PTZ",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Garage — Install Ubiquiti G6 Pro Entry",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Garage — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Mudroom — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Family Room — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Family Room — Install Future Automation PS65",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Family Room — Install Samsung QN85LS03FWFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Primary Suite — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Primary Suite — Install Future Automation PS65",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Primary Suite — Install Samsung QN85LS03FWFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Flex — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Flex — Install Future Automation PS65",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Flex — Install Samsung QN85LS03FWFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Hot Tub Terrace — Install Sonance MX66 (2)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Hot Tub Terrace — Install Ubiquiti G6 PTZ",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Hot Tub Terrace — Install Ubiquiti U7-Outdoor",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Kitchen — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Library (Bar) — Install Future Automation PS40",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Library (Bar) — Install Samsung QN50LS03FAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Living Room — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Living Room — Install Future Automation PS65",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Living Room — Install Samsung QN85LS03FWFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Mudroom — Install Ubiquiti G6 Pro Entry",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3363,8 +3200,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 40,
-      "overdueTasks": 7,
+      "openTasks": 39,
+      "overdueTasks": 6,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3607,12 +3444,6 @@
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Please stage the bin for this job",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
         }
       ],
       "timelines": [
@@ -3700,7 +3531,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 29,
+      "openTasks": 20,
       "overdueTasks": 9,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -3719,66 +3550,6 @@
         },
         {
           "name": "Admin: Item needs to be added/requested in WeQuote for the job: (1ea) Future Automation IWRE4. Note taken by Quincy on 1/21/26",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bed 2 — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bed 2 — Install Samsung QN55QN80FAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bed 2 — Install Snap One SM-RR-T-M",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Family Room — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Family Room — Install Future Automation PS65",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Family Room — Install Samsung QN75QN80FAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Living Room — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Living Room — Install Future Automation PS65",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Living Room — Install Samsung QN75QN80FAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Pantry — Install Ubiquiti U7-Pro-Max",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3857,6 +3628,12 @@
         },
         {
           "name": "Install: Project is ready for Client Training / Service Turnover to be scheduled",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: SP-110 Kitchen zone is buzzing",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
