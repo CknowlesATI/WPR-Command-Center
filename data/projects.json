@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T14:56:51.195Z",
+  "lastUpdated": "2026-12-04T20:39:38.169Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -11,8 +11,8 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 53,
-      "overdueTasks": 8,
+      "openTasks": 50,
+      "overdueTasks": 7,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -114,18 +114,6 @@
         },
         {
           "name": "Equipment Installation Tracker - Lvl 2: Family Room — Install Samsung QN115QN90FF",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: Family Room — Install Sonance VX66R (4)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: Primary Bath — Install Sonance VX66R (2)",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -329,12 +317,6 @@
           "externalUrl": ""
         },
         {
-          "name": "Warehouse: Linked C/O 1.1 Security System 11/25/26: Return parts back to stock",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "This is a test",
           "status": "todo",
           "source": "Command Center",
@@ -366,8 +348,8 @@
         {
           "key": "install",
           "label": "Install",
-          "start": "2026-12-07",
-          "end": "2026-12-07",
+          "start": "2026-12-14",
+          "end": "2026-12-14",
           "status": ""
         }
       ],
@@ -799,8 +781,8 @@
         {
           "key": "install",
           "label": "Install",
-          "start": "2027-01-04",
-          "end": "2027-01-04",
+          "start": "2027-01-18",
+          "end": "2027-01-18",
           "status": ""
         }
       ],
@@ -943,8 +925,8 @@
         {
           "key": "install",
           "label": "Install",
-          "start": "2027-01-11",
-          "end": "2027-01-11",
+          "start": "2027-01-04",
+          "end": "2027-01-04",
           "status": ""
         }
       ],
@@ -1207,8 +1189,8 @@
         {
           "key": "install",
           "label": "Install",
-          "start": "2026-12-16",
-          "end": "2026-12-16",
+          "start": "2027-01-04",
+          "end": "2027-01-04",
           "status": ""
         }
       ],
@@ -1253,7 +1235,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 12,
+      "openTasks": 13,
       "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -1272,6 +1254,12 @@
         },
         {
           "name": "ATI PM: Christen, The Sonos will need to be transferred to the new customer. As well as the Apple TV's",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Admin: Project needs Reconciled - Pull parts into pile",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1743,8 +1731,8 @@
         {
           "key": "trim",
           "label": "Trim",
-          "start": "2026-12-03",
-          "end": "2026-12-03",
+          "start": "2026-12-07",
+          "end": "2026-12-07",
           "status": "complete"
         },
         {
@@ -1757,8 +1745,8 @@
         {
           "key": "install",
           "label": "Install",
-          "start": "2026-12-22",
-          "end": "2026-12-22",
+          "start": "2026-12-21",
+          "end": "2026-12-21",
           "status": ""
         }
       ],
@@ -2179,8 +2167,8 @@
         {
           "key": "trim",
           "label": "Trim",
-          "start": "2026-12-04",
-          "end": "2026-12-04",
+          "start": "2026-12-07",
+          "end": "2026-12-07",
           "status": ""
         },
         {
@@ -2193,8 +2181,8 @@
         {
           "key": "install",
           "label": "Install",
-          "start": "2026-12-28",
-          "end": "2026-12-28",
+          "start": "2026-12-29",
+          "end": "2026-12-29",
           "status": ""
         }
       ],
@@ -2239,7 +2227,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 22,
+      "openTasks": 21,
       "overdueTasks": 11,
       "highPriorityTasks": 2,
       "risks": 0,
@@ -2375,12 +2363,6 @@
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Do we know when the access control parts will arrive?",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
         }
       ],
       "timelines": [
@@ -2469,7 +2451,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 10,
-      "overdueTasks": 2,
+      "overdueTasks": 1,
       "highPriorityTasks": 4,
       "risks": 0,
       "nextHandoff": null,
@@ -2551,8 +2533,8 @@
         {
           "key": "trim",
           "label": "Trim",
-          "start": null,
-          "end": null,
+          "start": "2027-05-31",
+          "end": "2027-05-31",
           "status": ""
         },
         {
@@ -2576,13 +2558,6 @@
           "label": "Overdue task",
           "detail": "Install: WB Back boxes are onsite (9 total) - these need to be installed. Some areas still need framing finished. (talk to Bill about which ",
           "dueDate": "2026-06-05",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
-          "dueDate": "2026-12-01",
           "source": "Pulse"
         },
         {
@@ -2626,7 +2601,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 10,
-      "overdueTasks": 4,
+      "overdueTasks": 3,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -2708,8 +2683,8 @@
         {
           "key": "trim",
           "label": "Trim",
-          "start": null,
-          "end": null,
+          "start": "2027-06-07",
+          "end": "2027-06-07",
           "status": ""
         },
         {
@@ -2748,13 +2723,6 @@
           "detail": "Install: Install WB Back boxes (8 total)",
           "dueDate": "2026-06-19",
           "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
-          "dueDate": "2026-12-01",
-          "source": "Pulse"
         }
       ],
       "links": []
@@ -2769,7 +2737,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 7,
-      "overdueTasks": 1,
+      "overdueTasks": 0,
       "highPriorityTasks": 1,
       "risks": 0,
       "nextHandoff": null,
@@ -2833,8 +2801,8 @@
         {
           "key": "trim",
           "label": "Trim",
-          "start": null,
-          "end": null,
+          "start": "2027-06-14",
+          "end": "2027-06-14",
           "status": ""
         },
         {
@@ -2855,13 +2823,6 @@
       "attention": [
         {
           "severity": "red",
-          "label": "Overdue task",
-          "detail": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
-          "dueDate": "2026-12-01",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
           "label": "Critical aging",
           "detail": "Procore #250: Nicked wire",
           "dueDate": null,
@@ -2880,7 +2841,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 3,
-      "overdueTasks": 1,
+      "overdueTasks": 0,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -2920,8 +2881,8 @@
         {
           "key": "trim",
           "label": "Trim",
-          "start": null,
-          "end": null,
+          "start": "2027-06-21",
+          "end": "2027-06-21",
           "status": ""
         },
         {
@@ -2939,15 +2900,7 @@
           "status": ""
         }
       ],
-      "attention": [
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
-          "dueDate": "2026-12-01",
-          "source": "Pulse"
-        }
-      ],
+      "attention": [],
       "links": []
     },
     {
@@ -3200,7 +3153,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 39,
+      "openTasks": 18,
       "overdueTasks": 6,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -3218,121 +3171,7 @@
           "externalUrl": ""
         },
         {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 1 — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 1 — Install Future Automation PS55",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 1 — Install Samsung QN65LS03FWFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 1 — Install Snap One WattBox IP Wi-Fi (2 outlets)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 2 Closet — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 2 — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 2 — Install Future Automation PS55",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 2 — Install Samsung QN65LS03FWFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 2 — Install Snap One WattBox IP Wi-Fi (2 outlets)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 3 — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 3 — Install Future Automation PS55",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 3 — Install Samsung QN65LS03FWFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 3 — Install Snap One WattBox IP Wi-Fi (2 outlets)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Family Room — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Family Room — Install Future Automation PS65",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Family Room — Install HD Anywhere XTND Audio (100) eARC",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Family Room — Install Samsung QN85LS03FWFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Family Room — Install Snap One WattBox IP Wi-Fi (2 outlets)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Equipment Installation Tracker - Lvl 1: Hot Tub Terrace — Install Sonance VXXT6R",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Hot Tub Terrace — Install Ubiquiti U7-Outdoor",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3344,55 +3183,25 @@
           "externalUrl": ""
         },
         {
-          "name": "Equipment Installation Tracker - Lvl 1: Pantry — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Primary Closet — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Primary Suite — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Primary Suite — Install Future Automation PS65",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Primary Suite — Install HD Anywhere XTND Audio (100) eARC",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Equipment Installation Tracker - Lvl 1: Primary Suite — Install James Loudspeaker PD42-4 (2)",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
         },
         {
-          "name": "Equipment Installation Tracker - Lvl 1: Primary Suite — Install Samsung QN75LS03FWFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Primary Suite — Install Snap One WattBox IP Wi-Fi (2 outlets)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Equipment Installation Tracker - Lvl 1: Primary Suite — Install Sonance VX66R (2)",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Coordinate Allwest adding splice case.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Ensure electricians or Soulus does not need network to lighting panel.",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3410,7 +3219,25 @@
           "externalUrl": ""
         },
         {
+          "name": "Install: Lable tv remotes. And stage with Apple TV chargers. Currently in back boxes.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
           "name": "Install: Living Room - We can not do blind wire at TV locations, this will need a single gang box and will get trimmed out with a wall plate",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Plug in and power up Primary Bed Sonos amp on Overc and at rack. When or if speakers are added in room",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Power on Hot tub Terrace Port in OVRC when after speakers are installed.",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3471,8 +3298,8 @@
         {
           "key": "install",
           "label": "Install",
-          "start": "2026-11-30",
-          "end": "2026-11-30",
+          "start": "2026-12-02",
+          "end": "2026-12-02",
           "status": ""
         }
       ],
@@ -3531,7 +3358,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 20,
+      "openTasks": 22,
       "overdueTasks": 9,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -3550,6 +3377,12 @@
         },
         {
           "name": "Admin: Item needs to be added/requested in WeQuote for the job: (1ea) Future Automation IWRE4. Note taken by Quincy on 1/21/26",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Admin: Project Needs Reconciled - Pull all parts aside",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3598,6 +3431,12 @@
         },
         {
           "name": "Install: Follow-up with electricians regarding outlets in TV back-boxes",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Install panel cover and brush plate",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3935,8 +3774,8 @@
         {
           "key": "install",
           "label": "Install",
-          "start": "2026-12-17",
-          "end": "2026-12-17",
+          "start": "2026-12-18",
+          "end": "2026-12-18",
           "status": ""
         }
       ],
@@ -4478,8 +4317,8 @@
         {
           "key": "trim",
           "label": "Trim",
-          "start": "2026-12-09",
-          "end": "2026-12-09",
+          "start": "2026-12-11",
+          "end": "2026-12-11",
           "status": "active"
         },
         {
@@ -4492,8 +4331,8 @@
         {
           "key": "install",
           "label": "Install",
-          "start": "2026-12-30",
-          "end": "2026-12-30",
+          "start": "2027-01-11",
+          "end": "2027-01-11",
           "status": ""
         }
       ],
@@ -4769,8 +4608,8 @@
         {
           "key": "install",
           "label": "Install",
-          "start": "2026-12-14",
-          "end": "2026-12-14",
+          "start": "2026-12-07",
+          "end": "2026-12-07",
           "status": ""
         }
       ],
@@ -4815,7 +4654,7 @@
       "phase": "Install",
       "startDate": null,
       "endDate": null,
-      "openTasks": 24,
+      "openTasks": 25,
       "overdueTasks": 13,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -4969,6 +4808,12 @@
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
+        },
+        {
+          "name": "Install: Gun Range- Place WAP in final position. Wiring will need to be routed.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
         }
       ],
       "timelines": [
@@ -5096,15 +4941,15 @@
         {
           "key": "trim",
           "label": "Trim",
-          "start": null,
-          "end": null,
+          "start": "2027-10-11",
+          "end": "2027-10-11",
           "status": ""
         },
         {
           "key": "install",
           "label": "Install",
-          "start": null,
-          "end": null,
+          "start": "2027-11-08",
+          "end": "2027-11-08",
           "status": ""
         }
       ],
@@ -5171,8 +5016,8 @@
         {
           "key": "trim",
           "label": "Trim",
-          "start": "2026-12-14",
-          "end": "2026-12-14",
+          "start": "2027-01-11",
+          "end": "2027-01-11",
           "status": ""
         },
         {
