@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T20:39:38.169Z",
+  "lastUpdated": "2026-12-08T01:46:42.774Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -979,7 +979,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 29,
-      "overdueTasks": 4,
+      "overdueTasks": 5,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1222,6 +1222,13 @@
           "detail": "Install: L3 Kitchen: Move WAP",
           "dueDate": "2026-11-24",
           "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Finance: Expedited shipping charges $556.41, is this going to be billable to homeowner?",
+          "dueDate": "2026-12-04",
+          "source": "Pulse"
         }
       ],
       "links": []
@@ -1236,7 +1243,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 13,
-      "overdueTasks": 4,
+      "overdueTasks": 5,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1382,6 +1389,13 @@
           "label": "Overdue task",
           "detail": "Rack Build: Family and Flex PDUs do not match in System and Domotz",
           "dueDate": "2026-10-05",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Admin: Project needs Reconciled - Pull parts into pile",
+          "dueDate": "2026-12-04",
           "source": "Pulse"
         }
       ],
@@ -2451,7 +2465,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 10,
-      "overdueTasks": 1,
+      "overdueTasks": 2,
       "highPriorityTasks": 4,
       "risks": 0,
       "nextHandoff": null,
@@ -2561,6 +2575,13 @@
           "source": "Pulse"
         },
         {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
+          "dueDate": "2026-12-04",
+          "source": "Pulse"
+        },
+        {
           "severity": "green",
           "label": "New",
           "detail": "Procore #366: WPR Observation TH Unit 9 There are several penetrations through the CLT that are not caulked.",
@@ -2601,7 +2622,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 10,
-      "overdueTasks": 3,
+      "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -2723,6 +2744,13 @@
           "detail": "Install: Install WB Back boxes (8 total)",
           "dueDate": "2026-06-19",
           "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
+          "dueDate": "2026-12-04",
+          "source": "Pulse"
         }
       ],
       "links": []
@@ -2737,7 +2765,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 7,
-      "overdueTasks": 0,
+      "overdueTasks": 1,
       "highPriorityTasks": 1,
       "risks": 0,
       "nextHandoff": null,
@@ -2823,6 +2851,13 @@
       "attention": [
         {
           "severity": "red",
+          "label": "Overdue task",
+          "detail": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
+          "dueDate": "2026-12-04",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
           "label": "Critical aging",
           "detail": "Procore #250: Nicked wire",
           "dueDate": null,
@@ -2841,7 +2876,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 3,
-      "overdueTasks": 0,
+      "overdueTasks": 1,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -2900,7 +2935,15 @@
           "status": ""
         }
       ],
-      "attention": [],
+      "attention": [
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Admin: How are we billing for the T&M work completed by Satcom? This needs to be billed out for Nov revenue.",
+          "dueDate": "2026-12-04",
+          "source": "Pulse"
+        }
+      ],
       "links": []
     },
     {
@@ -3358,8 +3401,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 22,
-      "overdueTasks": 9,
+      "openTasks": 18,
+      "overdueTasks": 10,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3383,24 +3426,6 @@
         },
         {
           "name": "Admin: Project Needs Reconciled - Pull all parts aside",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Primary Suite — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Primary Suite — Install Future Automation PS55",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Primary Suite — Install Samsung QN65QN80FAFXZA",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3449,12 +3474,6 @@
         },
         {
           "name": "Install: Living Room - Sub location needs power (either move sub or get them to move power)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Livingroom TV Grey network cable is intermittent. May need to check termination",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -4387,7 +4406,7 @@
       "name": "Skier Services",
       "area": "Skier Services",
       "team": "Big-D Skier Services",
-      "health": "green",
+      "health": "red",
       "phase": "Trim",
       "startDate": "2025-06-04",
       "endDate": "2026-11-30",
