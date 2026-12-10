@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T23:27:11.466Z",
+  "lastUpdated": "2026-12-10T02:50:19.081Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -965,8 +965,8 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 29,
-      "overdueTasks": 5,
+      "openTasks": 28,
+      "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1074,12 +1074,6 @@
         },
         {
           "name": "Equipment Installation Tracker - Lvl 3: L3 Living Room — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Finance: Expedited shipping charges $556.41, is this going to be billable to homeowner?",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1208,13 +1202,6 @@
           "label": "Overdue task",
           "detail": "Install: L3 Kitchen: Move WAP",
           "dueDate": "2026-11-24",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Finance: Expedited shipping charges $556.41, is this going to be billable to homeowner?",
-          "dueDate": "2026-12-04",
           "source": "Pulse"
         }
       ],
@@ -1382,7 +1369,7 @@
           "severity": "red",
           "label": "Overdue task",
           "detail": "Admin: Project needs Reconciled - Pull parts into pile",
-          "dueDate": "2026-12-04",
+          "dueDate": "2026-12-09",
           "source": "Pulse"
         }
       ],
@@ -2199,7 +2186,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 22,
-      "overdueTasks": 11,
+      "overdueTasks": 12,
       "highPriorityTasks": 2,
       "risks": 0,
       "nextHandoff": null,
@@ -2427,7 +2414,7 @@
       "phase": "Pre-Wire",
       "startDate": null,
       "endDate": null,
-      "openTasks": 10,
+      "openTasks": 9,
       "overdueTasks": 1,
       "highPriorityTasks": 4,
       "risks": 0,
@@ -2490,12 +2477,6 @@
           "name": "Procore #388: WPR Observation TH Unit 9 Acoustical caulk drywall to CLT",
           "status": "todo",
           "source": "Procore",
-          "externalUrl": ""
-        },
-        {
-          "name": "Production: What is the meaning of Life, the Universe, and Everything",
-          "status": "todo",
-          "source": "Pulse",
           "externalUrl": ""
         }
       ],
@@ -2577,7 +2558,7 @@
       "phase": "Pre-Wire",
       "startDate": null,
       "endDate": null,
-      "openTasks": 11,
+      "openTasks": 10,
       "overdueTasks": 3,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -2638,12 +2619,6 @@
         },
         {
           "name": "Install: Unit 10 – Locate and uncover buried sprinkler wire and 3PC wires",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Production: What is the meaning of Life, the Universe, and Everything",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -2719,7 +2694,7 @@
       "phase": "Pre-Wire",
       "startDate": null,
       "endDate": null,
-      "openTasks": 7,
+      "openTasks": 6,
       "overdueTasks": 0,
       "highPriorityTasks": 1,
       "risks": 0,
@@ -2764,12 +2739,6 @@
           "name": "Procore #250: Nicked wire",
           "status": "todo",
           "source": "Procore",
-          "externalUrl": ""
-        },
-        {
-          "name": "Production: What is the meaning of Life, the Universe, and Everything",
-          "status": "todo",
-          "source": "Pulse",
           "externalUrl": ""
         }
       ],
@@ -2823,7 +2792,7 @@
       "phase": "Pre-Wire",
       "startDate": null,
       "endDate": null,
-      "openTasks": 3,
+      "openTasks": 2,
       "overdueTasks": 0,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -2842,12 +2811,6 @@
         },
         {
           "name": "Install: Splice speaker wiring in rooftop junction boxes",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Production: What is the meaning of Life, the Universe, and Everything",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3137,7 +3100,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 19,
-      "overdueTasks": 6,
+      "overdueTasks": 7,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -4853,7 +4816,7 @@
       "phase": "Pre-Wire",
       "startDate": null,
       "endDate": null,
-      "openTasks": 5,
+      "openTasks": 4,
       "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -4864,12 +4827,6 @@
         "changeOrders": ""
       },
       "taskList": [
-        {
-          "name": "Production: What is the meaning of Life, the Universe, and Everything",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
         {
           "name": "Production: What is the meaning of Life, the Universe, and Everything",
           "status": "todo",
@@ -4959,8 +4916,8 @@
       "phase": "Pre-Wire",
       "startDate": "2026-02-02",
       "endDate": "2026-12-28",
-      "openTasks": 1,
-      "overdueTasks": 1,
+      "openTasks": 0,
+      "overdueTasks": 0,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -4969,14 +4926,7 @@
         "deposit": "",
         "changeOrders": ""
       },
-      "taskList": [
-        {
-          "name": "Production: What is the meaning of Life, the Universe, and Everything",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        }
-      ],
+      "taskList": [],
       "timelines": [
         {
           "key": "prewire",
@@ -5000,15 +4950,7 @@
           "status": ""
         }
       ],
-      "attention": [
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Production: What is the meaning of Life, the Universe, and Everything",
-          "dueDate": "2026-04-03",
-          "source": "Pulse"
-        }
-      ],
+      "attention": [],
       "links": []
     }
   ]
