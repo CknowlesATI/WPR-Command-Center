@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T02:50:19.081Z",
+  "lastUpdated": "2026-12-11T05:43:39.720Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -1217,7 +1217,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 13,
-      "overdueTasks": 5,
+      "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1240,12 +1240,6 @@
           "externalUrl": ""
         },
         {
-          "name": "Admin: Project needs Reconciled - Pull parts into pile",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Equipment Installation Tracker - Lvl 1: L1 Entry — Install Ubiquiti G4 Doorbell Pro PoE Kit",
           "status": "todo",
           "source": "Pulse",
@@ -1259,6 +1253,12 @@
         },
         {
           "name": "Equipment Installation Tracker - Lvl 3: L3 Kitchen — Install Ubiquiti U7-Pro-Max",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Finance: WQ Transfers once C/O 4.5 is accepted.",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1364,13 +1364,6 @@
           "detail": "Rack Build: Family and Flex PDUs do not match in System and Domotz",
           "dueDate": "2026-10-05",
           "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Admin: Project needs Reconciled - Pull parts into pile",
-          "dueDate": "2026-12-09",
-          "source": "Pulse"
         }
       ],
       "links": []
@@ -1384,7 +1377,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 52,
+      "openTasks": 54,
       "overdueTasks": 3,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -1395,6 +1388,18 @@
         "changeOrders": "Pending"
       },
       "taskList": [
+        {
+          "name": "ATI PM: Reminder to turn over Sonos to the new owner. Login and password are in documents, Rack build",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "ATI PM: Reminder, Turn on Auto Reboot on PDU1 and 2",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
         {
           "name": "Equipment Installation Tracker - Lvl 1: L1 Bedroom 1 — Install Apple TV 4K (128G)",
           "status": "todo",
@@ -1772,7 +1777,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 55,
+      "openTasks": 43,
       "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -1784,25 +1789,7 @@
       },
       "taskList": [
         {
-          "name": "Admin: Lvl 3 Flex Room - will need horizontal adapter for mounting TV at install",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Equipment Installation Tracker - Lvl 1: Bedroom 1 — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 1 — Install Future Automation PS55",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 1 — Install Samsung QN65QN80FAFXZA",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1815,18 +1802,6 @@
         },
         {
           "name": "Equipment Installation Tracker - Lvl 1: Bedroom 2 — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 2 — Install Future Automation PS55",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: Bedroom 2 — Install Samsung QN65QN80FAFXZA",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1880,12 +1855,6 @@
           "externalUrl": ""
         },
         {
-          "name": "Equipment Installation Tracker - Lvl 2: Bedroom 3 — Install Samsung QN65QN80FAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Equipment Installation Tracker - Lvl 2: Bedroom 3 — Install Snap One WattBox IP Wi-Fi (2 outlets)",
           "status": "todo",
           "source": "Pulse",
@@ -1904,12 +1873,6 @@
           "externalUrl": ""
         },
         {
-          "name": "Equipment Installation Tracker - Lvl 2: Bedroom 4 — Install Samsung QN65QN80FAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Equipment Installation Tracker - Lvl 2: Bedroom 4 — Install Snap One WattBox IP Wi-Fi (2 outlets)",
           "status": "todo",
           "source": "Pulse",
@@ -1917,18 +1880,6 @@
         },
         {
           "name": "Equipment Installation Tracker - Lvl 2: Family Room — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: Family Room — Install Future Automation PS65",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: Family Room — Install Samsung QN75QN80FAFXZA",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1970,18 +1921,6 @@
           "externalUrl": ""
         },
         {
-          "name": "Equipment Installation Tracker - Lvl 2: Primary Suite — Install Future Automation PS55",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: Primary Suite — Install Samsung QN65QN80FAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Equipment Installation Tracker - Lvl 2: Primary Suite — Install Snap One WattBox IP Wi-Fi (2 outlets)",
           "status": "todo",
           "source": "Pulse",
@@ -2001,12 +1940,6 @@
         },
         {
           "name": "Equipment Installation Tracker - Lvl 3: Flex — Install James Loudspeaker PD62 (4)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: Flex — Install Samsung QN75QN80FAFXZA",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -2323,7 +2256,7 @@
           "externalUrl": ""
         },
         {
-          "name": "Warehouse: Project Reconcile",
+          "name": "Warehouse: Please stage access control parts",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -2858,8 +2791,8 @@
       "phase": "WPR Handover",
       "startDate": "2025-06-02",
       "endDate": "2026-09-01",
-      "openTasks": 24,
-      "overdueTasks": 9,
+      "openTasks": 14,
+      "overdueTasks": 7,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": "2026-08-14",
@@ -2876,25 +2809,7 @@
           "externalUrl": ""
         },
         {
-          "name": "ATI: Trim Phone/Data wires in Flex Room A101c.",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "ATI: Trim Phone/Data wires in Primary Suite.",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "ATI: Turn On Auto Reboot on PDU 1 and PDU 3. When rack is installed and powered and internet is live.",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Admin: How can we integrate with HVAC system?",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -2906,49 +2821,19 @@
           "externalUrl": ""
         },
         {
-          "name": "Install: AV Mech Room - ADD PICTURES OF SERVICE SMURF TUBE PRE-DRYWALL to Pulse Plans Folder",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Clean up Pendant Speaker Wires.",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Install: Family Room: Swap out 5m HDMI cable for 7m so that it will reach into the rack completely. Plug directly into game console, do not ",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
         },
         {
-          "name": "Install: Final Room Checklist has been completed.",
+          "name": "Install: Find shielded Cat6 for Starlink connection and run into A/V panel",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
         },
         {
           "name": "Install: Garage Mech Room: Need to determine how wiring is going to be managed. Follow-up with SIGIL regarding this",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Install Starlink on Penthouse rooftop",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Kitchen - SP-120 showing short",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Living Room - SP-125 showing short",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -2972,19 +2857,7 @@
           "externalUrl": ""
         },
         {
-          "name": "Install: Project is ready for Client Training / Service Turnover to be scheduled",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Install: SA20 off the floor",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Shorten Pendant Speaker Wires - no loops",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3076,15 +2949,15 @@
         {
           "severity": "red",
           "label": "Overdue task",
-          "detail": "Install: Install Starlink on Penthouse rooftop",
-          "dueDate": "2026-10-05",
+          "detail": "Install: Power Whips",
+          "dueDate": "2026-11-06",
           "source": "Pulse"
         },
         {
           "severity": "red",
           "label": "Overdue task",
-          "detail": "Install: Clean up Pendant Speaker Wires.",
-          "dueDate": "2026-10-07",
+          "detail": "Install: SA20 off the floor",
+          "dueDate": "2026-11-06",
           "source": "Pulse"
         }
       ],
@@ -3100,7 +2973,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 19,
-      "overdueTasks": 7,
+      "overdueTasks": 6,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3136,6 +3009,12 @@
         },
         {
           "name": "Equipment Installation Tracker - Lvl 1: Primary Suite — Install Sonance VX66R (2)",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Finance: WQ Transfers once C/O 3.4 is accepted",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3214,12 +3093,6 @@
         },
         {
           "name": "Install: Relocate keypad (KP-102) wire in the Vestibule.",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Project Reconcile",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3311,7 +3184,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 18,
-      "overdueTasks": 10,
+      "overdueTasks": 9,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3334,7 +3207,7 @@
           "externalUrl": ""
         },
         {
-          "name": "Admin: Project Needs Reconciled - Pull all parts aside",
+          "name": "Finance: WQ Transfers once C/O 3.5 is accepted",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -4816,8 +4689,8 @@
       "phase": "Pre-Wire",
       "startDate": null,
       "endDate": null,
-      "openTasks": 4,
-      "overdueTasks": 4,
+      "openTasks": 3,
+      "overdueTasks": 3,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -4827,12 +4700,6 @@
         "changeOrders": ""
       },
       "taskList": [
-        {
-          "name": "Production: What is the meaning of Life, the Universe, and Everything",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
         {
           "name": "Satcom - Prewire: In the Lower level bar we need roughly 10 feet of plastic conduit and two 90 conduit pieces for the bar to get the flood w",
           "status": "todo",
@@ -4876,13 +4743,6 @@
         }
       ],
       "attention": [
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Production: What is the meaning of Life, the Universe, and Everything",
-          "dueDate": "2026-08-27",
-          "source": "Pulse"
-        },
         {
           "severity": "red",
           "label": "Overdue task",
