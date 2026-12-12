@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T05:43:39.720Z",
+  "lastUpdated": "2026-12-12T05:42:41.421Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -1217,7 +1217,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 13,
-      "overdueTasks": 4,
+      "overdueTasks": 5,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1363,6 +1363,13 @@
           "label": "Overdue task",
           "detail": "Rack Build: Family and Flex PDUs do not match in System and Domotz",
           "dueDate": "2026-10-05",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Finance: WQ Transfers once C/O 4.5 is accepted.",
+          "dueDate": "2026-12-11",
           "source": "Pulse"
         }
       ],
@@ -2973,7 +2980,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 19,
-      "overdueTasks": 6,
+      "overdueTasks": 7,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3184,7 +3191,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 18,
-      "overdueTasks": 9,
+      "overdueTasks": 10,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
