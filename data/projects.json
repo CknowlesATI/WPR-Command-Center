@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T05:42:41.421Z",
+  "lastUpdated": "2026-12-15T09:57:53.562Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -7,7 +7,7 @@
       "name": "WPR Unit 1",
       "area": "Units 1-6",
       "team": "Big-D Units 1-6",
-      "health": "green",
+      "health": "red",
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
@@ -2125,8 +2125,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 22,
-      "overdueTasks": 12,
+      "openTasks": 21,
+      "overdueTasks": 11,
       "highPriorityTasks": 2,
       "risks": 0,
       "nextHandoff": null,
@@ -2258,12 +2258,6 @@
         },
         {
           "name": "Rack Build: Rename Library Apple TV Port 8 To Library Switch Port 8 in all places needed",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Please stage access control parts",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3190,8 +3184,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 18,
-      "overdueTasks": 10,
+      "openTasks": 17,
+      "overdueTasks": 9,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3293,12 +3287,6 @@
         },
         {
           "name": "Rack Build: Please turn on \"Auto Reboot\" when rack is installed and powered",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Rack Build: Pro Max 48 PoE Switch pulled from stock",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -4696,7 +4684,7 @@
       "phase": "Pre-Wire",
       "startDate": null,
       "endDate": null,
-      "openTasks": 3,
+      "openTasks": 4,
       "overdueTasks": 3,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -4721,6 +4709,12 @@
         },
         {
           "name": "Satcom - Prewire: In the master bedroom closet, the flood is on the opposite wall from where the washer and dryer will be",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Warehouse: Please stage all pre-wire equipment on 12/15/26",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
