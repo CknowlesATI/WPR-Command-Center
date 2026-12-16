@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T05:50:34.756Z",
+  "lastUpdated": "2026-12-16T20:58:24.133Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -11,7 +11,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 50,
+      "openTasks": 54,
       "overdueTasks": 7,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -251,6 +251,24 @@
           "externalUrl": ""
         },
         {
+          "name": "Install: Confirm Family Room structural backing with Big-D for 115-inch TV and attached speakers",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Coordinate Flex Room rock modifications with Big-D for art lift installation",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Document outstanding installation items, programming deficiencies and builder dependencies",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
           "name": "Install: Final Room Checklist has been completed.",
           "status": "todo",
           "source": "Pulse",
@@ -276,6 +294,12 @@
         },
         {
           "name": "Install: Splice roof-top speaker splice points",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Test and verify complete A/V system functionality and programming",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -965,7 +989,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 28,
+      "openTasks": 34,
       "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -978,6 +1002,18 @@
       "taskList": [
         {
           "name": "Admin: As-builts turned into design 5/20/26",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Admin: Confirm rack, WAPs and installation materials are available for transport",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Admin: Rack handoff with Scott",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1085,6 +1121,24 @@
           "externalUrl": ""
         },
         {
+          "name": "Install: Connect WAP runs at the rack and verify each access point is online",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Coordinate with Jay Rausch and verify network equipment, internet and Wi-Fi operation",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Deliver equipment rack, install and connect to existing ISP service",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
           "name": "Install: Document the Unit 4 patch-panel port map",
           "status": "todo",
           "source": "Pulse",
@@ -1142,6 +1196,12 @@
           "name": "Procore #4890: Need to adjust all Smurf tubes to be 2” in unit 4",
           "status": "progress",
           "source": "Procore",
+          "externalUrl": ""
+        },
+        {
+          "name": "Warehouse: Stage TH4 rack, WAPs and Axis cameras for Friday 12/18 pickup",
+          "status": "todo",
+          "source": "Pulse",
           "externalUrl": ""
         }
       ],
@@ -1385,7 +1445,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 55,
-      "overdueTasks": 4,
+      "overdueTasks": 3,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1777,13 +1837,6 @@
           "detail": "Install: Site walk",
           "dueDate": "2026-10-05",
           "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Warehouse: ATI C/O 4.5 (12/14/26): Return Parts Back to Stock & Pull from Stock and Stage",
-          "dueDate": "2026-12-15",
-          "source": "Pulse"
         }
       ],
       "links": []
@@ -1797,7 +1850,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 43,
+      "openTasks": 45,
       "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -2050,6 +2103,18 @@
         },
         {
           "name": "Install: Site walk",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Transfer Sonos to customer's account",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Turn auto reboot back on once rack is up and running stable",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3204,7 +3269,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 17,
-      "overdueTasks": 9,
+      "overdueTasks": 8,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3402,7 +3467,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 25,
+      "openTasks": 26,
       "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -3562,6 +3627,12 @@
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
+        },
+        {
+          "name": "Warehouse: Staging Phase 2 (Day 1) - Pickup 12/19",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
         }
       ],
       "timelines": [
@@ -3635,8 +3706,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 80,
-      "overdueTasks": 10,
+      "openTasks": 87,
+      "overdueTasks": 12,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3646,6 +3717,12 @@
         "changeOrders": ""
       },
       "taskList": [
+        {
+          "name": "ATI PM: Target Date - Production Schedule",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
         {
           "name": "ATI: Parts needing removed from inventory (prewire)",
           "status": "todo",
@@ -4073,6 +4150,24 @@
           "externalUrl": ""
         },
         {
+          "name": "Install: Complete available A/V panel trim, wire management and labeling",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Complete device trim and install blank plates where required",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Document remaining Phase 1 installation items, material shortages and construction dependencies",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
           "name": "Install: Final Room Checklist has been completed.",
           "status": "todo",
           "source": "Pulse",
@@ -4115,7 +4210,25 @@
           "externalUrl": ""
         },
         {
+          "name": "Install: Verify A/V closet construction readiness and accessibility",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Verify available pendant speaker hardware against remaining installation locations",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
           "name": "Install: Walk through the project for verification of wiring and project status.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Warehouse: Order pendant speaker hardware as indicated in the notes below",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -4791,6 +4904,13 @@
         {
           "severity": "red",
           "label": "Overdue task",
+          "detail": "Production: What is the meaning of Life, the Universe, and Everything",
+          "dueDate": "2026-08-28",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
           "detail": "Satcom - Prewire: In the Lower level bar we need roughly 10 feet of plastic conduit and two 90 conduit pieces for the bar to get the flood w",
           "dueDate": "2026-11-23",
           "source": "Pulse"
@@ -4807,13 +4927,6 @@
           "label": "Overdue task",
           "detail": "Satcom - Prewire: In the master bedroom closet, the flood is on the opposite wall from where the washer and dryer will be",
           "dueDate": "2026-11-23",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Warehouse: Please stage all pre-wire equipment on 12/15/26",
-          "dueDate": "2026-12-15",
           "source": "Pulse"
         }
       ],
