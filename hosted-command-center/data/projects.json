@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T20:58:24.133Z",
+  "lastUpdated": "2026-12-17T17:51:44.897Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -12,7 +12,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 54,
-      "overdueTasks": 7,
+      "overdueTasks": 9,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -990,7 +990,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 34,
-      "overdueTasks": 4,
+      "overdueTasks": 5,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1262,6 +1262,13 @@
           "label": "Overdue task",
           "detail": "Install: L3 Kitchen: Move WAP",
           "dueDate": "2026-11-24",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Admin: Confirm rack, WAPs and installation materials are available for transport",
+          "dueDate": "2026-12-16",
           "source": "Pulse"
         }
       ],
@@ -3269,7 +3276,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 17,
-      "overdueTasks": 8,
+      "overdueTasks": 9,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3467,7 +3474,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 26,
+      "openTasks": 27,
       "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -3629,6 +3636,12 @@
           "externalUrl": ""
         },
         {
+          "name": "PM: Reminder to transfer Sonos to client account.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
           "name": "Warehouse: Staging Phase 2 (Day 1) - Pickup 12/19",
           "status": "todo",
           "source": "Pulse",
@@ -3706,8 +3719,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 87,
-      "overdueTasks": 12,
+      "openTasks": 85,
+      "overdueTasks": 13,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -4223,18 +4236,6 @@
         },
         {
           "name": "Install: Walk through the project for verification of wiring and project status.",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Order pendant speaker hardware as indicated in the notes below",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Please order 2 boxes of 1/4\" black wire wrap",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
