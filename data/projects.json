@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T17:37:17.478Z",
+  "lastUpdated": "2026-12-21T20:59:16.851Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -11,8 +11,8 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 54,
-      "overdueTasks": 9,
+      "openTasks": 35,
+      "overdueTasks": 10,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -71,18 +71,6 @@
           "externalUrl": ""
         },
         {
-          "name": "Equipment Installation Tracker - Lvl 2: Bedroom 3 — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: Family Room — Install Crestron TSR-310-B",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Equipment Installation Tracker - Lvl 2: Family Room — Install Future Automation PS80-SAM115",
           "status": "todo",
           "source": "Pulse",
@@ -119,18 +107,6 @@
           "externalUrl": ""
         },
         {
-          "name": "Equipment Installation Tracker - Lvl 2: Primary Closet — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: Primary Suite — Install Crestron TSR-310-B",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Equipment Installation Tracker - Lvl 2: Primary Suite — Install Future Automation PIC-H3",
           "status": "todo",
           "source": "Pulse",
@@ -149,91 +125,7 @@
           "externalUrl": ""
         },
         {
-          "name": "Equipment Installation Tracker - Lvl 2: Primary Suite — Install KEF LS50 Meta Black (2)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: Primary Suite — Install Samsung QN75QN900FFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: Dining — Install James Loudspeaker PD42-4 (2)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: Flex — Install Crestron TSR-310-B",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: Flex — Install Episode IRF-1",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: Flex — Install Future Automation PIC-H-CUSTOM",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: Flex — Install Future Automation PS65",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: Flex — Install HD Anywhere XTND Audio (300)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: Flex — Install James Loudspeaker PD42-4 (4)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: Flex — Install Samsung QN85QN990HFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Equipment Installation Tracker - Lvl 3: Hot Tub Terrace — Install Rockustics Cherry Bomb (2)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: Hot Tub Terrace — Install Ubiquiti G6 Turret",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: Hot Tub Terrace — Install Ubiquiti U7-Outdoor",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: Kitchen — Install Sonance VX66R (2)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: Kitchen — Install Ubiquiti U7-Pro-Max",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -270,12 +162,6 @@
         },
         {
           "name": "Install: Final Room Checklist has been completed.",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Mudroom: Locate WAP 102 wire and prep for install",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -402,13 +288,6 @@
         {
           "severity": "red",
           "label": "Overdue task",
-          "detail": "Install: Mudroom: Locate WAP 102 wire and prep for install",
-          "dueDate": "2026-11-20",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
           "detail": "Rack Build: Turn auto reboot on in rack PDU 1 after rack is up and running stable.",
           "dueDate": "2026-11-20",
           "source": "Pulse"
@@ -417,6 +296,13 @@
           "severity": "red",
           "label": "Overdue task",
           "detail": "Rack Build: Add APs and Cameras to Domotz after install",
+          "dueDate": "2026-11-27",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Rack Build: Register Crestron account to Customer account after install",
           "dueDate": "2026-11-27",
           "source": "Pulse"
         }
@@ -989,8 +875,8 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 34,
-      "overdueTasks": 6,
+      "openTasks": 33,
+      "overdueTasks": 9,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1197,12 +1083,6 @@
           "status": "progress",
           "source": "Procore",
           "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Stage TH4 rack, WAPs and Axis cameras for Friday 12/18 pickup",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
         }
       ],
       "timelines": [
@@ -1274,8 +1154,8 @@
         {
           "severity": "red",
           "label": "Overdue task",
-          "detail": "Warehouse: Stage TH4 rack, WAPs and Axis cameras for Friday 12/18 pickup",
-          "dueDate": "2026-12-17",
+          "detail": "Admin: Rack handoff with Scott",
+          "dueDate": "2026-12-18",
           "source": "Pulse"
         }
       ],
@@ -3484,12 +3364,12 @@
       "name": "WPR Condo 202",
       "area": "Condos/Penthouse",
       "team": "Big-D Condos/Penthouse",
-      "health": "green",
+      "health": "red",
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 28,
-      "overdueTasks": 5,
+      "openTasks": 26,
+      "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3654,18 +3534,6 @@
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: PICK UP DRAPES FOR 3RD FLOOR-ASAP",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Staging Phase 2 (Day 1) - Pickup 12/19",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
         }
       ],
       "timelines": [
@@ -3725,13 +3593,6 @@
           "label": "Overdue task",
           "detail": "Install: Trim out all locations.",
           "dueDate": "2026-11-17",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Warehouse: PICK UP DRAPES FOR 3RD FLOOR-ASAP",
-          "dueDate": "2026-12-17",
           "source": "Pulse"
         }
       ],
@@ -4353,8 +4214,8 @@
       "phase": "Trim",
       "startDate": "2025-06-04",
       "endDate": "2026-11-30",
-      "openTasks": 31,
-      "overdueTasks": 5,
+      "openTasks": 30,
+      "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -4543,12 +4404,6 @@
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: ATI C/O 2.6 (12/14/26): Return parts back to stock",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
         }
       ],
       "timelines": [
@@ -4608,13 +4463,6 @@
           "label": "Overdue task",
           "detail": "Install: Follow-up regarding Main Lounge Speaker",
           "dueDate": "2026-10-05",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Warehouse: ATI C/O 2.6 (12/14/26): Return parts back to stock",
-          "dueDate": "2026-12-15",
           "source": "Pulse"
         }
       ],
@@ -4863,7 +4711,7 @@
       "phase": "Pre-Wire",
       "startDate": null,
       "endDate": null,
-      "openTasks": 5,
+      "openTasks": 4,
       "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -4894,12 +4742,6 @@
         },
         {
           "name": "Satcom - Prewire: In the master bedroom closet, the flood is on the opposite wall from where the washer and dryer will be",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Please stage all pre-wire equipment on 12/15/26",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
