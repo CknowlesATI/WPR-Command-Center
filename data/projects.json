@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T20:59:16.851Z",
+  "lastUpdated": "2026-12-22T19:06:05.615Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -731,7 +731,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 9,
+      "openTasks": 10,
       "overdueTasks": 3,
       "highPriorityTasks": 2,
       "risks": 0,
@@ -794,6 +794,12 @@
           "name": "Procore #4390: Motion sensor should be in corner",
           "status": "todo",
           "source": "Procore",
+          "externalUrl": ""
+        },
+        {
+          "name": "Warehouse: Please stage the bin for this job",
+          "status": "todo",
+          "source": "Pulse",
           "externalUrl": ""
         }
       ],
@@ -1334,12 +1340,12 @@
       "name": "WPR Unit 6",
       "area": "Units 1-6",
       "team": "Big-D Units 1-6",
-      "health": "green",
+      "health": "red",
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 55,
-      "overdueTasks": 4,
+      "openTasks": 18,
+      "overdueTasks": 2,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1357,42 +1363,6 @@
         },
         {
           "name": "ATI PM: Reminder, Turn on Auto Reboot on PDU1 and 2",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Bedroom 1 — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Bedroom 1 — Install Future Automation PS40",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Bedroom 1 — Install Samsung QN55QN80HAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Bedroom 2 — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Bedroom 2 — Install Future Automation PS40",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Bedroom 2 — Install Samsung QN55QN80HAFXZA",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1416,168 +1386,6 @@
           "externalUrl": ""
         },
         {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Garage — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Mudroom — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Bedroom 3 — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Bedroom 3 — Install Future Automation PS40",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Bedroom 3 — Install Samsung QN55QN80HAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Bedroom 3 — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Bedroom 4 — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Bedroom 4 — Install Future Automation PS40",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Bedroom 4 — Install Samsung QN55QN80HAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Family Room — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Family Room — Install Future Automation PS65",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Family Room — Install Samsung QN75QN80HAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Family Room — Install Sanus WSSATM1-B2",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Family Room — Install Sonance VX66R (2)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Family Room — Install Sonos Arc Ultra",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Family Room — Install Sonos Sub (Gen 4)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Primary Bath — Install Sonance VX66R (2)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Primary Closet — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Primary Sitting — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Primary Sitting — Install Future Automation PS40",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 2: L2 Primary Sitting — Install Samsung QN55QN80HAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Dining — Install James PD42-4 (2)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Flex — Install Apple TV 4K (128G)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Flex — Install Future Automation PS55",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Flex — Install HD Anywhere XTND Audio (100) eARC",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Flex — Install James PD42-4 (4)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Flex — Install Samsung QN65QN80HAFXZA",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Equipment Installation Tracker - Lvl 3: L3 Hot Tub Terrace — Install Rockustics Cherry Bomb (2)",
           "status": "todo",
           "source": "Pulse",
@@ -1591,24 +1399,6 @@
         },
         {
           "name": "Equipment Installation Tracker - Lvl 3: L3 Hot Tub Terrace — Install Ubiquiti U7-Outdoor",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Kitchen — Install Sonance VX66R (2)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Kitchen — Install Ubiquiti U7-Pro-Max",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Living Room — Install James PD42-4 (4)",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1633,12 +1423,6 @@
         },
         {
           "name": "Install: Lvl 1 AV Mech Room - Panel Clean up - Terminations upon contract",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Lvl 1 front door - stone needs cut for doorbell box",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1714,13 +1498,6 @@
         {
           "severity": "red",
           "label": "Overdue task",
-          "detail": "Install: Lvl 1 front door - stone needs cut for doorbell box",
-          "dueDate": "2026-05-22",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
           "detail": "Install: Lvl 3 Flex Room - verify WB26 is installed (65\" Tv going here)",
           "dueDate": "2026-05-22",
           "source": "Pulse"
@@ -1730,13 +1507,6 @@
           "label": "Overdue task",
           "detail": "Install: Site walk",
           "dueDate": "2026-10-05",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Warehouse: ATI C/O 4.5 (12/14/26): Return Parts Back to Stock & Pull from Stock and Stage",
-          "dueDate": "2026-12-17",
           "source": "Pulse"
         }
       ],
@@ -2771,7 +2541,7 @@
       "phase": "WPR Handover",
       "startDate": "2025-06-02",
       "endDate": "2026-09-01",
-      "openTasks": 14,
+      "openTasks": 15,
       "overdueTasks": 7,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -2832,6 +2602,12 @@
         },
         {
           "name": "Install: Project has been verified as complete with Project Manager",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Run longer HDMI For Family Room LSI",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -2952,7 +2728,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 20,
+      "openTasks": 22,
       "overdueTasks": 8,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -3000,6 +2776,12 @@
           "externalUrl": ""
         },
         {
+          "name": "Install: ADD PLUMBERS PANEL RACK ROOM",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
           "name": "Install: Coordinate Allwest adding splice case.",
           "status": "todo",
           "source": "Pulse",
@@ -3019,6 +2801,12 @@
         },
         {
           "name": "Install: Follow-up w/ Electricians regarding outlets in TV back-boxes",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: INSTALL SECOND SA-20",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3169,7 +2957,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 17,
+      "openTasks": 22,
       "overdueTasks": 9,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -3194,6 +2982,18 @@
         },
         {
           "name": "Finance: WQ Transfers once C/O 3.5 is accepted",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: ADD PLUMBERS PANEL.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: ADD SECOND SA-20",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3229,6 +3029,12 @@
           "externalUrl": ""
         },
         {
+          "name": "Install: INSTALL RACK PC",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
           "name": "Install: Install panel cover and brush plate",
           "status": "todo",
           "source": "Pulse",
@@ -3236,6 +3042,12 @@
         },
         {
           "name": "Install: Kitchen Patio: Install two black outdoor blank plates on wiring locations",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: LOCATE PANEL BRUSHPLATE AND INSTALL.",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3254,6 +3066,12 @@
         },
         {
           "name": "Install: Project is ready for Client Training / Service Turnover to be scheduled",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: RELABLE SPEAER WHIPS",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
