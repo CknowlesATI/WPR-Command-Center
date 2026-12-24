@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T18:54:58.687Z",
+  "lastUpdated": "2026-12-24T18:37:20.062Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -11,7 +11,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 36,
+      "openTasks": 35,
       "overdueTasks": 10,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -222,12 +222,6 @@
         },
         {
           "name": "Rack Build: Turn auto reboot on in rack PDU 1 after rack is up and running stable.",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Reconcile parts",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -737,7 +731,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 10,
+      "openTasks": 9,
       "overdueTasks": 3,
       "highPriorityTasks": 2,
       "risks": 0,
@@ -800,12 +794,6 @@
           "name": "Procore #4390: Motion sensor should be in corner",
           "status": "todo",
           "source": "Procore",
-          "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Please stage the bin for this job",
-          "status": "todo",
-          "source": "Pulse",
           "externalUrl": ""
         }
       ],
@@ -1356,8 +1344,8 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 18,
-      "overdueTasks": 2,
+      "openTasks": 11,
+      "overdueTasks": 1,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1380,37 +1368,7 @@
           "externalUrl": ""
         },
         {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Driveway — Install Ubiquiti G6 Turret",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Entry — Install Ubiquiti G6 Pro Entry",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 1: L1 Entry — Install Ubiquiti G6 Turret",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Equipment Installation Tracker - Lvl 3: L3 Hot Tub Terrace — Install Rockustics Cherry Bomb (2)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Hot Tub Terrace — Install Ubiquiti G6 Turret",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Equipment Installation Tracker - Lvl 3: L3 Hot Tub Terrace — Install Ubiquiti U7-Outdoor",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1423,30 +1381,6 @@
         },
         {
           "name": "Install: Install mud in hanger in primary sitting",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Lvl 1 AV Mech Room - Fiber junction box solution with Big-D",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Lvl 1 AV Mech Room - Panel Clean up - Terminations upon contract",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Lvl 3 Flex Room - verify WB26 is installed (65\" Tv going here)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: PENDING APPROVAL - Bedrooms 1,2,3,4 will get WB21 Tv Back Boxes (for 55\" Tvs)",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1465,6 +1399,18 @@
         },
         {
           "name": "Install: Site walk",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Stage Apple TV remotes, Charging cables and Sonos Eras. When furniture is complete.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Warehouse: Linked C/O 2.5 Return parts back to stock",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1510,13 +1456,6 @@
         {
           "severity": "red",
           "label": "Overdue task",
-          "detail": "Install: Lvl 3 Flex Room - verify WB26 is installed (65\" Tv going here)",
-          "dueDate": "2026-05-22",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
           "detail": "Install: Site walk",
           "dueDate": "2026-10-05",
           "source": "Pulse"
@@ -1534,7 +1473,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 45,
-      "overdueTasks": 4,
+      "overdueTasks": 5,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1872,6 +1811,13 @@
           "label": "Overdue task",
           "detail": "Install: Site walk",
           "dueDate": "2026-10-05",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Install: Turn auto reboot back on once rack is up and running stable",
+          "dueDate": "2026-12-23",
           "source": "Pulse"
         }
       ],
@@ -2740,8 +2686,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 22,
-      "overdueTasks": 8,
+      "openTasks": 21,
+      "overdueTasks": 7,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -2876,12 +2822,6 @@
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Please stage (2) floods. They were short in the bin. Please also stage a panel door",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
         }
       ],
       "timelines": [
@@ -2969,8 +2909,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 22,
-      "overdueTasks": 9,
+      "openTasks": 23,
+      "overdueTasks": 10,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3012,6 +2952,12 @@
         },
         {
           "name": "Install: AV Mech Room - ADD PICTURES OF SERVICE SMURF TUBE PRE-DRYWALL (USE DURING INSTALL) to Pulse Plans Folder",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Bed 5 WAP - Fix wiring (blue or brown pairs are bad)",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
