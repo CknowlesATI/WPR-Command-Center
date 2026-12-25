@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T18:37:20.062Z",
+  "lastUpdated": "2026-12-25T18:37:56.608Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -11,7 +11,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 35,
+      "openTasks": 37,
       "overdueTasks": 10,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -222,6 +222,18 @@
         },
         {
           "name": "Rack Build: Turn auto reboot on in rack PDU 1 after rack is up and running stable.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Warehouse: Pull from Stock and Stage to Job: 2ea Sonance MX66",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Warehouse: Reconcile parts",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1177,7 +1189,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 13,
-      "overdueTasks": 5,
+      "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1324,13 +1336,6 @@
           "detail": "Rack Build: Family and Flex PDUs do not match in System and Domotz",
           "dueDate": "2026-10-05",
           "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Finance: WQ Transfers once C/O 4.5 is accepted.",
-          "dueDate": "2026-12-11",
-          "source": "Pulse"
         }
       ],
       "links": []
@@ -1344,8 +1349,8 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 11,
-      "overdueTasks": 1,
+      "openTasks": 12,
+      "overdueTasks": 3,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1363,6 +1368,12 @@
         },
         {
           "name": "ATI PM: Reminder, Turn on Auto Reboot on PDU1 and 2",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Admin: ATI: Ready to final bill, need to reconcile parts to send out final bill by 12/30",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1458,6 +1469,20 @@
           "label": "Overdue task",
           "detail": "Install: Site walk",
           "dueDate": "2026-10-05",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Warehouse: Linked C/O 2.5 Return parts back to stock",
+          "dueDate": "2026-12-24",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Warehouse: Reconcile left over parts",
+          "dueDate": "2026-12-24",
           "source": "Pulse"
         }
       ],
@@ -2686,8 +2711,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 21,
-      "overdueTasks": 7,
+      "openTasks": 22,
+      "overdueTasks": 6,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -2697,6 +2722,12 @@
         "changeOrders": ""
       },
       "taskList": [
+        {
+          "name": "Admin: SOLUS: Lighting is ready to final bill, Need to Reconcile Parts.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
         {
           "name": "Admin: Update As-builts (Tv locations and any other wiring changes)",
           "status": "todo",
@@ -2910,7 +2941,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 23,
-      "overdueTasks": 10,
+      "overdueTasks": 9,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -2928,6 +2959,12 @@
         },
         {
           "name": "Admin: Item needs to be added/requested in WeQuote for the job: (1ea) Future Automation IWRE4. Note taken by Quincy on 1/21/26",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Admin: SOLUS: Lighting is ready to final bill, Need to Reconcile Parts.",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3011,12 +3048,6 @@
           "externalUrl": ""
         },
         {
-          "name": "Install: Living Room - Sub location needs power (either move sub or get them to move power)",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Install: Project has been verified as complete with Project Manager",
           "status": "todo",
           "source": "Pulse",
@@ -3093,13 +3124,6 @@
         {
           "severity": "red",
           "label": "Overdue task",
-          "detail": "Install: Living Room - Sub location needs power (either move sub or get them to move power)",
-          "dueDate": "2026-08-17",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
           "detail": "Admin: Item needs to be added/requested in WeQuote for the job: (1ea) Future Automation IWRE4. Note taken by Quincy on 1/21/26",
           "dueDate": "2026-08-19",
           "source": "Pulse"
@@ -3131,6 +3155,13 @@
           "detail": "Install: TV Locations w/ no back-box: Trim out wiring with two network jacks using blue and grey Cat6 wires. Blue on bottom.",
           "dueDate": "2026-10-16",
           "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Install: Bunkroom: install plate",
+          "dueDate": "2026-10-19",
+          "source": "Pulse"
         }
       ],
       "links": []
@@ -3144,8 +3175,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 26,
-      "overdueTasks": 4,
+      "openTasks": 27,
+      "overdueTasks": 3,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3156,7 +3187,19 @@
       },
       "taskList": [
         {
+          "name": "Admin: ATI: Ready to final bill, need to reconcile parts to send out final bill by 12/30",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
           "name": "Admin: Item needs to be added/requested in WeQuote for the job: (1ea) Future Automation IWRE4. Note taken by Quincy on 1/21/26",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Admin: SOLUS: Lighting is ready to final bill, Need to Reconcile Parts.",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3282,12 +3325,6 @@
           "externalUrl": ""
         },
         {
-          "name": "Install: Living Room Fireplace: Trim out wiring that was suppose to be \"buried\"",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
           "name": "Install: Project has been verified as complete with Project Manager",
           "status": "todo",
           "source": "Pulse",
@@ -3354,13 +3391,6 @@
           "severity": "red",
           "label": "Overdue task",
           "detail": "Install: Follow-up with electricians regarding the outlets in the TV back-boxes",
-          "dueDate": "2026-10-05",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Install: Living Room Fireplace: Trim out wiring that was suppose to be \"buried\"",
           "dueDate": "2026-10-05",
           "source": "Pulse"
         },
