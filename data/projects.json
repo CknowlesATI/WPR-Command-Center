@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T18:37:56.608Z",
+  "lastUpdated": "2026-12-28T22:16:40.091Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -11,7 +11,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 37,
+      "openTasks": 36,
       "overdueTasks": 10,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -222,12 +222,6 @@
         },
         {
           "name": "Rack Build: Turn auto reboot on in rack PDU 1 after rack is up and running stable.",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Pull from Stock and Stage to Job: 2ea Sonance MX66",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -743,8 +737,8 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 9,
-      "overdueTasks": 3,
+      "openTasks": 8,
+      "overdueTasks": 2,
       "highPriorityTasks": 2,
       "risks": 0,
       "nextHandoff": null,
@@ -767,6 +761,12 @@
           "externalUrl": ""
         },
         {
+          "name": "Install: Family Room - Retro 1 Cat6 wire from low-volt wires at outlet height to ceiling where electrical whips are",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
           "name": "Install: Final Room Checklist has been completed.",
           "status": "todo",
           "source": "Pulse",
@@ -780,18 +780,6 @@
         },
         {
           "name": "Install: Project is ready for Client Training / Service Turnover to be scheduled",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: There are two observations open, please address accordingly",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Was primary closet",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -845,13 +833,6 @@
           "label": "Overdue task",
           "detail": "Admin: Unit 3 - Observation #2027: QC - FIELD OBSERVATION - Doorbell Wrong Location",
           "dueDate": "2025-11-19",
-          "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Install: There are two observations open, please address accordingly",
-          "dueDate": "2026-10-05",
           "source": "Pulse"
         },
         {
@@ -2941,7 +2922,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 23,
-      "overdueTasks": 9,
+      "overdueTasks": 10,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
