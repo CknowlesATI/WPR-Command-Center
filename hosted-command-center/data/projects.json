@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T22:16:40.091Z",
+  "lastUpdated": "2026-12-29T19:50:25.583Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -12,7 +12,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 36,
-      "overdueTasks": 10,
+      "overdueTasks": 11,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -737,7 +737,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 8,
+      "openTasks": 7,
       "overdueTasks": 2,
       "highPriorityTasks": 2,
       "risks": 0,
@@ -756,12 +756,6 @@
         },
         {
           "name": "Install: Clean up A/V panel wiring and put cover on",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
-        {
-          "name": "Install: Family Room - Retro 1 Cat6 wire from low-volt wires at outlet height to ceiling where electrical whips are",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -868,7 +862,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 34,
+      "openTasks": 33,
       "overdueTasks": 9,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -1075,12 +1069,6 @@
           "name": "Procore #4890: Need to adjust all Smurf tubes to be 2” in unit 4",
           "status": "progress",
           "source": "Procore",
-          "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Please stage the bin for this job",
-          "status": "todo",
-          "source": "Pulse",
           "externalUrl": ""
         }
       ],
@@ -1331,7 +1319,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 12,
-      "overdueTasks": 3,
+      "overdueTasks": 2,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1458,13 +1446,6 @@
           "detail": "Warehouse: Linked C/O 2.5 Return parts back to stock",
           "dueDate": "2026-12-24",
           "source": "Pulse"
-        },
-        {
-          "severity": "red",
-          "label": "Overdue task",
-          "detail": "Warehouse: Reconcile left over parts",
-          "dueDate": "2026-12-24",
-          "source": "Pulse"
         }
       ],
       "links": []
@@ -1479,7 +1460,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 45,
-      "overdueTasks": 5,
+      "overdueTasks": 6,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1824,6 +1805,13 @@
           "label": "Overdue task",
           "detail": "Install: Turn auto reboot back on once rack is up and running stable",
           "dueDate": "2026-12-23",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Install: Transfer Sonos to customer's account",
+          "dueDate": "2026-12-28",
           "source": "Pulse"
         }
       ],
@@ -2693,7 +2681,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 22,
-      "overdueTasks": 6,
+      "overdueTasks": 7,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -2921,7 +2909,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 23,
+      "openTasks": 24,
       "overdueTasks": 10,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -2988,6 +2976,12 @@
         },
         {
           "name": "Install: Center living room tv using offset.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Deck Camera Wiring: install black blank cover plate.",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -3156,7 +3150,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 27,
+      "openTasks": 28,
       "overdueTasks": 3,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -3325,6 +3319,12 @@
         },
         {
           "name": "PM: Reminder to transfer Sonos to client account.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Warehouse: Pick up drapes from Galaxy",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
