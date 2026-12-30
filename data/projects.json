@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T19:50:25.583Z",
+  "lastUpdated": "2026-12-30T19:21:11.910Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -737,7 +737,7 @@
       "phase": "WPR Handover",
       "startDate": null,
       "endDate": null,
-      "openTasks": 7,
+      "openTasks": 9,
       "overdueTasks": 2,
       "highPriorityTasks": 2,
       "risks": 0,
@@ -774,6 +774,18 @@
         },
         {
           "name": "Install: Project is ready for Client Training / Service Turnover to be scheduled",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Transfer Sonos To Customer Account",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
+        {
+          "name": "Install: Turn \"Auto Reboot\" back on once rack is up and running stable",
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
@@ -1158,7 +1170,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 13,
-      "overdueTasks": 4,
+      "overdueTasks": 5,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1305,6 +1317,13 @@
           "detail": "Rack Build: Family and Flex PDUs do not match in System and Domotz",
           "dueDate": "2026-10-05",
           "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Finance: WQ Transfers once C/O 4.5 is accepted.",
+          "dueDate": "2026-12-29",
+          "source": "Pulse"
         }
       ],
       "links": []
@@ -1319,7 +1338,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 12,
-      "overdueTasks": 2,
+      "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1446,6 +1465,20 @@
           "detail": "Warehouse: Linked C/O 2.5 Return parts back to stock",
           "dueDate": "2026-12-24",
           "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Admin: ATI: Ready to final bill, need to reconcile parts to send out final bill by 12/30",
+          "dueDate": "2026-12-29",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Warehouse: Reconcile left over parts",
+          "dueDate": "2026-12-29",
+          "source": "Pulse"
         }
       ],
       "links": []
@@ -1455,11 +1488,11 @@
       "name": "WPR Unit 7",
       "area": "Units 7-12",
       "team": "Big-D Units 7-12",
-      "health": "green",
+      "health": "red",
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 45,
+      "openTasks": 46,
       "overdueTasks": 6,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -1470,6 +1503,12 @@
         "changeOrders": ""
       },
       "taskList": [
+        {
+          "name": "Admin: ATI: Project close to final billing, please reconcile parts.",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
         {
           "name": "Equipment Installation Tracker - Lvl 1: Bedroom 1 — Install Apple TV 4K (128G)",
           "status": "todo",
@@ -2681,7 +2720,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 22,
-      "overdueTasks": 7,
+      "overdueTasks": 8,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -2910,7 +2949,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 24,
-      "overdueTasks": 10,
+      "overdueTasks": 11,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3150,8 +3189,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 28,
-      "overdueTasks": 3,
+      "openTasks": 26,
+      "overdueTasks": 4,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -3161,12 +3200,6 @@
         "changeOrders": ""
       },
       "taskList": [
-        {
-          "name": "Admin: ATI: Ready to final bill, need to reconcile parts to send out final bill by 12/30",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
-        },
         {
           "name": "Admin: Item needs to be added/requested in WeQuote for the job: (1ea) Future Automation IWRE4. Note taken by Quincy on 1/21/26",
           "status": "todo",
@@ -3322,12 +3355,6 @@
           "status": "todo",
           "source": "Pulse",
           "externalUrl": ""
-        },
-        {
-          "name": "Warehouse: Pick up drapes from Galaxy",
-          "status": "todo",
-          "source": "Pulse",
-          "externalUrl": ""
         }
       ],
       "timelines": [
@@ -3381,6 +3408,13 @@
           "detail": "Install: Trim out all locations.",
           "dueDate": "2026-11-17",
           "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Admin: SOLUS: Lighting is ready to final bill, Need to Reconcile Parts.",
+          "dueDate": "2026-12-29",
+          "source": "Pulse"
         }
       ],
       "links": []
@@ -3394,7 +3428,7 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 85,
+      "openTasks": 86,
       "overdueTasks": 16,
       "highPriorityTasks": 0,
       "risks": 0,
@@ -3405,6 +3439,12 @@
         "changeOrders": ""
       },
       "taskList": [
+        {
+          "name": "ATI PM: Reminder to turn on Auto Reboot on PDU 1 when rack is installed",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
         {
           "name": "ATI PM: Target Date - Production Schedule",
           "status": "todo",
