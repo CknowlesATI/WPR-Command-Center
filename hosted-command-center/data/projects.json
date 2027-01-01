@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T19:44:05.123Z",
+  "lastUpdated": "2027-01-01T19:43:19.651Z",
   "source": "command-center-api",
   "projects": [
     {
@@ -1170,7 +1170,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 13,
-      "overdueTasks": 5,
+      "overdueTasks": 6,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1323,6 +1323,13 @@
           "label": "Overdue task",
           "detail": "Finance: WQ Transfers once C/O 4.5 is accepted.",
           "dueDate": "2026-12-29",
+          "source": "Pulse"
+        },
+        {
+          "severity": "red",
+          "label": "Overdue task",
+          "detail": "Install: Add Blank plate at livingroom tv Location",
+          "dueDate": "2026-12-31",
           "source": "Pulse"
         }
       ],
@@ -1492,8 +1499,8 @@
       "phase": "Trim",
       "startDate": null,
       "endDate": null,
-      "openTasks": 46,
-      "overdueTasks": 6,
+      "openTasks": 47,
+      "overdueTasks": 8,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -1503,6 +1510,12 @@
         "changeOrders": ""
       },
       "taskList": [
+        {
+          "name": "ATI PM: Create ICO for returned items",
+          "status": "todo",
+          "source": "Pulse",
+          "externalUrl": ""
+        },
         {
           "name": "Admin: ATI: Project close to final billing, please reconcile parts.",
           "status": "todo",
@@ -2533,7 +2546,7 @@
       "startDate": "2025-06-02",
       "endDate": "2026-09-01",
       "openTasks": 15,
-      "overdueTasks": 7,
+      "overdueTasks": 8,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": "2026-08-14",
@@ -2720,7 +2733,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 22,
-      "overdueTasks": 8,
+      "overdueTasks": 15,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
@@ -2949,7 +2962,7 @@
       "startDate": null,
       "endDate": null,
       "openTasks": 24,
-      "overdueTasks": 11,
+      "overdueTasks": 15,
       "highPriorityTasks": 0,
       "risks": 0,
       "nextHandoff": null,
